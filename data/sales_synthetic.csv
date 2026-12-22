@@ -1,0 +1,121 @@
+order_id,date,region,product,units,unit_price
+1001,2025-04-26," west",Water Bottle,5,12.00
+1002,2025-02-09,"South",Headphones,4,59.00
+1003,2025-03-16,"East",Water Bottle,14,12.00
+1004,2025-01-17,"South",Water Bottle,18,12.00
+1005,2025-04-29,"North",Notebook,20,4.50
+1006,2025-06-23,"South",Headphones,16,59.00
+1007,2025-06-04,"East",Desk Lamp,11,24.50
+1008,2025-03-21,"South ",Notebook,7,4.50
+1009,2025-05-10,"South",Notebook,6,4.50
+1010,2025-02-02,"West",Desk Lamp,8,24.50
+1011,2025-02-24,"North",Headphones,16,59.00
+1012,2025-05-18,"East",Backpack,17,39.99
+1013,2025-03-27,"east",Headphones,20,59.00
+1014,2025-02-16," west",Backpack,15,39.99
+1015,2025-02-27,"East",Desk Lamp,18,24.50
+1016,2025-01-13,"East",Water Bottle,1,12.00
+1017,2025-02-17,"South",Water Bottle,2,12.00
+1018,2025-05-16,"West",Desk Lamp,13,24.50
+1019,2025-04-04,"South",Notebook,5,4.50
+1020,2025-02-13,"South",Headphones,2,59.00
+1021,2025-04-22," west",Desk Lamp,2,24.50
+1022,2025-01-08,"West",Water Bottle,17,12.00
+1023,2025-03-26,"South",Backpack,17,39.99
+1024,2025-05-20,"South",Water Bottle,3,12.00
+1025,2025-04-14,"West",Backpack,2,39.99
+1026,2025-05-14,"West",Desk Lamp,16,24.50
+1027,2025-03-08,"West",Backpack,6,39.99
+1028,2025-03-07,"West",Notebook,15,4.50
+1029,2025-05-24," west",Notebook,18,4.50
+1030,2025-03-09,"West",Water Bottle,1,12.00
+1031,2025-03-23,"South",Notebook,3,4.50
+1032,2025-02-22,"South",Backpack,6,39.99
+1033,2025-03-10,"North",Water Bottle,13,12.00
+1034,2025-01-13,"NORTH",Desk Lamp,9,24.50
+1035,2025-06-05,"West",Desk Lamp,13,24.50
+1036,2025-06-13,"NORTH",Headphones,5,59.00
+1037,2025-02-03,"West",Water Bottle,9,12.00
+1038,2025-03-05,"NORTH",Notebook,14,4.50
+1039,2025-03-23,"South",Water Bottle,8,12.00
+1040,2025-03-20,"West",Desk Lamp,18,24.50
+1041,2025-05-04,"East",Desk Lamp,12,24.50
+1042,2025-02-22,"South",Notebook,10,4.50
+1043,2025-06-29,"south",Headphones,11,59.00
+1044,2025-02-01,"East",Headphones,9,59.00
+1045,2025-01-29,"NORTH",Headphones,3,59.00
+1046,2025-01-24,"East",Water Bottle,2,12.00
+1047,2025-01-30,"South",Notebook,7,4.50
+1048,2025-06-01," west",Desk Lamp,10,24.50
+1049,2025-05-09,"east",Water Bottle,11,12.00
+1050,2025-06-05,"South ",Headphones,10,59.00
+1051,2025-04-05,"South",Backpack,13,39.99
+1052,2025-01-27,"South",Water Bottle,2,12.00
+1053,2025-06-19,"North",Water Bottle,17,12.00
+1054,2025-02-07,"South",Desk Lamp,6,24.50
+1055,2025-05-11,"East",Water Bottle,5,12.00
+1056,2025-05-04,"East",Desk Lamp,10,24.50
+1057,2025-02-21,"South",Headphones,20,59.00
+1058,2025-05-22,"West",Notebook,19,4.50
+1059,2025-02-18," west",Desk Lamp,1,24.50
+1060,2025-03-17,"North",Desk Lamp,19,24.50
+1061,2025-02-26,"West",Desk Lamp,17,24.50
+1062,2025-06-04," west",Water Bottle,16,12.00
+1063,2025-02-10,"West",Water Bottle,17,12.00
+1064,2025-01-02,"east",Desk Lamp,13,24.50
+1065,2025-05-14,"North",Desk Lamp,18,24.50
+1066,2025-05-28,"North",Water Bottle,19,12.00
+1067,2025-06-30,"East",Water Bottle,14,12.00
+1068,2025-01-10,"North",Notebook,11,4.50
+1069,2025-02-10,"South",Water Bottle,2,12.00
+1070,2025-06-10,"NORTH",Water Bottle,14,12.00
+1071,2025-03-11,"North",Backpack,13,39.99
+1072,2025-06-05,"North",Notebook,18,4.50
+1073,2025-05-08,"North",Backpack,9,39.99
+1074,2025-05-25," west",Backpack,3,39.99
+1075,2025-02-02,"North",Water Bottle,10,12.00
+1076,2025-03-02,"East",Water Bottle,1,12.00
+1077,2025-06-04," west",Backpack,6,39.99
+1078,2025-02-26,"north",Headphones,2,59.00
+1079,2025-05-01,"EAST",Backpack,13,39.99
+1080,2025-01-17,"south",Notebook,12,4.50
+1081,2025-02-06,"West",Desk Lamp,3,24.50
+1082,2025-04-05,"east",Headphones,18,59.00
+1083,2025-02-03,"East",Notebook,10,4.50
+1084,2025-04-28,"North",Backpack,4,39.99
+1085,2025-01-21,"East",Notebook,18,4.50
+1086,2025-06-28,"West",Backpack,1,39.99
+1087,2025-03-13,"East",Water Bottle,9,12.00
+1088,2025-01-07,"East",Desk Lamp,10,24.50
+1089,2025-06-17,"East",Desk Lamp,1,24.50
+1090,2025-01-04,"East",Water Bottle,13,12.00
+1091,2025-06-13,"East",Backpack,2,39.99
+1092,2025-03-13,"South",Backpack,11,39.99
+1093,2025-04-15," North",Water Bottle,9,12.00
+1094,2025-06-21,"North",Water Bottle,3,12.00
+1095,2025-01-26,"North",Backpack,11,39.99
+1096,2025-05-18," North",Backpack,8,39.99
+1097,2025-02-23,"EAST",Headphones,6,59.00
+1098,2025-02-28,"North",Headphones,15,59.00
+1099,2025-01-25,"West",Water Bottle,19,12.00
+1100,2025-02-08,"EAST",Headphones,3,59.00
+1101,2025-04-03,"West",Headphones,3,59.00
+1102,2025-04-17,"east",Water Bottle,6,12.00
+1103,2025-02-09,"West",Desk Lamp,16,24.50
+1104,2025-04-04,"East",Water Bottle,17,12.00
+1105,2025-02-09,"South",Notebook,9,4.50
+1106,2025-01-15," west",Desk Lamp,15,24.50
+1107,2025-03-08,"NORTH",Notebook,1,4.50
+1108,2025-01-29,"East",Water Bottle,10,12.00
+1109,2025-02-20,"West",Headphones,18,59.00
+1110,2025-02-01,"south",Desk Lamp,9,24.50
+1111,2025-02-28,"South",Desk Lamp,18,24.50
+1112,2025-05-05,"East",Notebook,18,4.50
+1113,2025-05-02,"East",Desk Lamp,9,24.50
+1114,2025-03-18,"East",Water Bottle,3,12.00
+1115,2025-02-05,"South",Notebook,2,4.50
+1116,2025-03-07,"South ",Water Bottle,11,12.00
+1117,2025-03-04,"North",Headphones,17,59.00
+1118,2025-01-03,"south",Backpack,12,39.99
+1119,2025-03-15,"East",Backpack,17,39.99
+1120,2025-02-27,"South",Desk Lamp,12,24.50
