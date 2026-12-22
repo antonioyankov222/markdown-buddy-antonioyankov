@@ -1,0 +1,150 @@
+---
+title: "Sales Summary Script"
+author: "Antonio Yankov"
+date: "`r format(Sys.Date(), '%B %d, %Y')`"
+output:
+  html_document:
+    toc: true
+    highlight: tango
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = TRUE)
+library(dplyr)
+library(ggplot2)
+```
+
+> **AI Assistance Declaration:** I used ChatGPT for ideas on how to lay out this R Markdown file and for example code chunks. Prompts used: "Here's my R script description. Suggest Markdown formatting and code block examples.", "Add syntax highlighting and improve section organization (e.g., # Purpose, ## Inputs, ## Outputs)." and "Is the Markdown consistent with RMarkdown best practices?" I verified outputs by knitting this file in RStudio and checking that the tables match what `sales_summary.R` prints. All final calculations are done by myself.
+
+# Purpose
+
+This file explains my script `sales_summary.R` and runs the same code step by step.
+The script reads a made up sales file and cleans it.
+Then it sums up the sales by region and by month and makes one chart.
+
+## Inputs
+
+The script reads `data/sales_synthetic.csv`. It has 120 fake orders from January to June 2025.
+
+| Column | What it holds |
+|---|---|
+| `order_id` | Order number |
+| `date` | Order date (YYYY-MM-DD) |
+| `region` | Sales region. Some have extra spaces or odd capitals |
+| `product` | Product name |
+| `units` | How many units were sold |
+| `unit_price` | Price of one unit in dollars |
+
+## Outputs
+
+| File | What it holds |
+|---|---|
+| `output/region_summary.csv` | Orders, units, average order value and revenue for each region |
+| `output/monthly_summary.csv` | Orders, units and revenue for each month |
+| `output/revenue_by_region.png` | Bar chart of revenue by region |
+
+## Packages
+
+- `dplyr` for the cleaning and the summaries
+- `ggplot2` for the chart
+- `rmarkdown` and `knitr` to knit this file
+
+# Steps
+
+## 1. Read the data
+
+```{r read-data}
+sales <- read.csv("data/sales_synthetic.csv", stringsAsFactors = FALSE)
+
+str(sales)
+head(sales)
+```
+
+Before cleaning, the same region shows up under different spellings.
+
+```{r regions-before}
+table(sales$region)
+```
+
+## 2. Clean the data
+
+I trim the spaces and make every region Title Case.
+I also turn the date into a real date, add a month column and work out revenue as `units * unit_price`.
+
+```{r clean-data}
+sales <- sales %>%
+  mutate(
+    region  = tools::toTitleCase(tolower(trimws(region))),
+    date    = as.Date(date),
+    month   = format(date, "%Y-%m"),
+    revenue = units * unit_price
+  )
+
+table(sales$region)
+```
+
+Now there are only four regions.
+
+## 3. Summary by region
+
+Average order value is total revenue divided by the number of orders.
+
+```{r region-summary}
+region_summary <- sales %>%
+  group_by(region) %>%
+  summarise(
+    orders              = n(),
+    units_sold          = sum(units),
+    average_order_value = round(sum(revenue) / n(), 2),
+    total_revenue       = round(sum(revenue), 2)
+  ) %>%
+  arrange(desc(total_revenue))
+
+knitr::kable(region_summary, digits = 2)
+```
+
+The top region was **`r region_summary$region[1]`** with $`r format(region_summary$total_revenue[1], big.mark = ",", nsmall = 2)` in revenue.
+
+## 4. Summary by month
+
+```{r monthly-summary}
+monthly_summary <- sales %>%
+  group_by(month) %>%
+  summarise(
+    orders        = n(),
+    units_sold    = sum(units),
+    total_revenue = round(sum(revenue), 2)
+  ) %>%
+  arrange(month)
+
+knitr::kable(monthly_summary, digits = 2)
+```
+
+## 5. Chart
+
+```{r revenue-chart, fig.width=7, fig.height=4}
+revenue_plot <- ggplot(region_summary,
+                       aes(x = reorder(region, -total_revenue), y = total_revenue)) +
+  geom_col(fill = "steelblue") +
+  labs(title = "Revenue by Region", x = "Region", y = "Revenue ($)") +
+  theme_minimal()
+
+revenue_plot
+```
+
+## 6. Save the outputs
+
+```{r save-outputs}
+dir.create("output", showWarnings = FALSE)
+write.csv(region_summary, "output/region_summary.csv", row.names = FALSE)
+write.csv(monthly_summary, "output/monthly_summary.csv", row.names = FALSE)
+ggsave("output/revenue_by_region.png", revenue_plot, width = 6, height = 4)
+
+list.files("output")
+```
+
+# Notes
+
+- The data is made up, so these numbers don't mean anything for a real business.
+- The code here is the same as in `sales_summary.R`. If I change one I need to change the other.
+- Knit this file from the project folder so the `data/` path works.
